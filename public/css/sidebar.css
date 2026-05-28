@@ -1,0 +1,37 @@
+/* Main menu */
+.menu-item {
+    padding: 12px 20px;
+    display: block;
+    color: #0d3b66;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.menu-item:hover {
+    background-color: rgba(0,0,0,0.1);
+}
+
+/* Submenu */
+.submenu {
+    padding: 10px 40px;
+    display: block;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.submenu:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+.menu[aria-expanded="true"] i {
+    transform: rotate(90deg);
+    transition: 0.3s;
+}
+.submenu[aria-expanded="true"] i {
+    transform: rotate(90deg);
+    transition: 0.3s;
+}
+.menu i.fa-solid {
+    font-size: 16px;
+    color: #0d3b66;
+}

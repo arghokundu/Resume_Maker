@@ -1,0 +1,24 @@
+.profile-btn {
+    background: #5f9fff;
+    padding: 6px 14px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.profile-btn img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+.profile-btn:hover {
+    background: #4a8ae6;
+    color: white;
+}
